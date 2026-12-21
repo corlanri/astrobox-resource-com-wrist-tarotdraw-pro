@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "com.wrist.tarotdraw.pro",
+    "restype": "quick_app",
+    "name": "塔罗牌抽卡Pro",
+    "description": "腕上的塔罗牌，随时随地抽取属于你的答案。\n支持单张抽牌与三张牌阵，自由选择大阿尔卡那、小阿尔卡那牌池，提供正逆位牌义及六种牌阵。\n内置完整塔罗图鉴，支持查看牌面及最近10次抽牌记录。\n作者主页另有免费基础版，欢迎体验后再决定是否购买。",
+    "preview": [
+      "media/01-home.png",
+      "media/02-spreads.png",
+      "media/04-three-of-swords.png",
+      "media/03-celtic-cross.png"
+    ],
+    "icon": "media/香槟金像素星与塔罗牌-2.webp",
+    "cover": "media/奢华金色星芒塔罗牌-1.webp",
+    "author": [
+      {
+        "name": "MOCCHIYN",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
