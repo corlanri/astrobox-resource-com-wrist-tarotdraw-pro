@@ -2,16 +2,18 @@
   "item": {
     "id": "com.wrist.tarotdraw.pro",
     "restype": "quick_app",
-    "name": "塔罗牌抽卡Pro",
-    "description": "腕上的塔罗牌，随时随地抽取属于你的答案。\n支持单张抽牌与三张牌阵，自由选择大阿尔卡那、小阿尔卡那牌池，提供正逆位牌义及六种牌阵。\n内置完整塔罗图鉴，支持查看牌面及最近10次抽牌记录。\n作者主页另有免费基础版，欢迎体验后再决定是否购买。",
+    "name": "超级塔罗牌",
+    "description": "一本戴在手腕上的塔罗图鉴。\n完整收录78张塔罗牌，涵盖22张大阿尔卡那及权杖、圣杯、宝剑、星币四组小阿尔卡那。支持分类浏览、查看牌面及中英文牌名，自由切换正逆位解读，随时查阅每张牌的含义。\n内置自由抽牌与六种经典牌阵，支持单张、三张抽牌及自定义牌池，自动保存最近10次抽牌记录。\n无论是初识塔罗，还是日常查阅与练习，抬腕即可探索。",
     "preview": [
-      "media/01-home.png",
-      "media/02-spreads.png",
+      "media/02-catalog.png",
       "media/04-three-of-swords.png",
+      "media/01-major-arcana.png",
+      "media/03-home.png",
+      "media/02-spreads.png",
       "media/03-celtic-cross.png"
     ],
     "icon": "media/香槟金像素星与塔罗牌-2.webp",
-    "cover": "media/奢华金色星芒塔罗牌-1.webp",
+    "cover": "media/ChatGPT Image 2026年12月22日 22_11_04.webp",
     "author": [
       {
         "name": "MOCCHIYN",
@@ -23,27 +25,27 @@
   "downloads": {
     "xmb10": {
       "version": "1.0.2",
-      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "file_name": "downloads/tarot-pro-1.0.2.rpk",
       "versionCode": 3
     },
     "xmb10nfc": {
       "version": "1.0.2",
-      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "file_name": "downloads/tarot-pro-1.0.2.rpk",
       "versionCode": 3
     },
     "xmb11": {
       "version": "1.0.2",
-      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "file_name": "downloads/tarot-pro-1.0.2.rpk",
       "versionCode": 3
     },
     "xmb11nfc": {
       "version": "1.0.2",
-      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "file_name": "downloads/tarot-pro-1.0.2.rpk",
       "versionCode": 3
     },
     "xmb9": {
       "version": "1.0.2",
-      "file_name": "downloads/tarot-pro-1.0.2.resigned.rpk",
+      "file_name": "downloads/tarot-pro-1.0.2.rpk",
       "versionCode": 3
     }
   },
